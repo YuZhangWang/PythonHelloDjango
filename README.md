@@ -30,7 +30,7 @@
 | 原始目录 | `Python/25HelloDjango` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonHelloDjango`](https://github.com/YuZhangWang/PythonHelloDjango) |
-| 配套博客 | [Django 入门 Web 应用](https://yuzhang.wang/project-python-hello-django/) |
+| 配套博客 | [Django 入门 Web 应用](https://yuzhang.wang/299-python-hello-django/) |
 
 ## 目录结构
 
@@ -141,7 +141,7 @@ if __name__ == "__main__":
 
 ## 相关文章
 
-- 博客文章：[Django 入门 Web 应用](https://yuzhang.wang/project-python-hello-django/)
+- 博客文章：[Django 入门 Web 应用](https://yuzhang.wang/299-python-hello-django/)
 - GitHub 仓库：[PythonHelloDjango](https://github.com/YuZhangWang/PythonHelloDjango)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
